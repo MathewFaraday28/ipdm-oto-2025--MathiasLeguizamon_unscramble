@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Unscramble</string>
+    <string name="instructions">Adivina la palabra a partir de las letras desordenadas</string>
+    <string name="word_count">%1$d de %2$d palabras</string>
+    <string name="score">Puntaje: %1$d</string>
+    <string name="enter_your_word">Ingresa tu respuesta</string>
+    <string name="wrong_word">Palabra incorrecta</string>
+    <string name="skip">Saltar</string>
+    <string name="submit">Confirmar</string>
+    <string name="congratulations">Felicitaciones</string>
+    <string name="you_scored">Tu puntaje final fue %1$d</string>
+    <string name="play_again">Jugar de nuevo</string>
+    <string name="exit">Salir</string>
+</resources>
